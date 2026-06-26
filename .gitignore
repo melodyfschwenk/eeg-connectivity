@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+demo_data/
+export_for_python/
+*.set
+*.fdt
+*.mat
+ParticipantData.csv
+participants.csv
